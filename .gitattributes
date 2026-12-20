@@ -1,0 +1,3 @@
+# Interface web e docs não contam na linguagem do repositório
+MiniErpApi/wwwroot/** linguist-vendored
+docs/** linguist-documentation
